@@ -25,7 +25,7 @@ jobs:
       - name: Build APK
         env:
           PYTHONIOENCODING: utf-8
-        run: flet build apk --yes --verbose
+        run: flet build apk --verbose --no-rich-output
       - uses: actions/upload-artifact@v4
         with:
           name: TorrentBox-apk
