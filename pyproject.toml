@@ -1,0 +1,17 @@
+[project]
+name = "torrentbox"
+version = "1.0.0"
+description = "Torrent files browser in DBI style"
+requires-python = ">=3.10"
+dependencies = ["flet==0.28.3"]
+
+[tool.flet]
+org = "com.timur"
+product = "TorrentBox"
+company = "Timur"
+
+[tool.flet.app]
+path = "src"
+
+[tool.flet.android.permission]
+"android.permission.INTERNET" = true
